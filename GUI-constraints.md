@@ -1,8 +1,8 @@
-Prime components (checkboxes): 
-•	burger (chkBurger)
-•	french fries (chkFrenchFries)
-•	drink (chkDrink)
-•	dessert (chkDessert)
+Prime components (checkboxes): <br>
+<ul><li>burger (chkBurger)</li>
+<li>french fries (chkFrenchFries)</li>
+<li>drink (chkDrink)</li>
+<li>dessert (chkDessert)</li></ul>
 Constraints:
 •	Default behavior:
 1.	Within the option panel, only the prime components are visible.
